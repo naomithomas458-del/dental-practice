@@ -32,12 +32,6 @@ This project helped me practice building responsive websites using
 Bootstrap utilities and the grid system. I also practiced custom CSS
 animations and HTML form validation.
 
-## How to Run Locally
-
-1. Clone the repository
-2. Open the project in VS Code
-3. Open the HTML file using Live Server
-
 ## Author
 
 Naomi Thomas
